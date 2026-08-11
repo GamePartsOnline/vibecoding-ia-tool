@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sales Copy"
+  short_description: "Write concise evidence-based sales copy"
+  default_prompt: "Use $sales-copy to draft a personalized sales message without unsupported claims."

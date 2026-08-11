@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Research"
+  short_description: "Prioritize verifiable SEO opportunities"
+  default_prompt: "Use $seo-research to create a sourced SEO research brief for MoodboardAI."

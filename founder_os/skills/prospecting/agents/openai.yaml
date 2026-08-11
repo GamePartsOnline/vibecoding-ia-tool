@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prospecting"
+  short_description: "Qualify and prioritize B2B prospects"
+  default_prompt: "Use $prospecting to qualify a prospect list and propose evidence-based next actions."

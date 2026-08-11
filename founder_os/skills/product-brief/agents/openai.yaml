@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Brief"
+  short_description: "Turn ideas into actionable product briefs"
+  default_prompt: "Use $product-brief to turn a MoodboardAI idea into an actionable product brief."

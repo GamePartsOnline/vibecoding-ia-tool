@@ -1,0 +1,4 @@
+interface:
+  display_name: "Admin Sandbox"
+  short_description: "Prepare safe administrative drafts"
+  default_prompt: "Use $admin-sandbox to prepare a reversible administrative draft with approval checkpoints."
