@@ -29,3 +29,23 @@ The project is organized as follows:
 - This repository is intended as a prototype for design automation.
 - The current implementation focuses on idea generation and structure rather than a finished product.
 - Use the documentation in `/docs` to explore the project concept and agent design.
+
+## Day 3 — Skills et agents métier
+
+Le Founder OS de MoodboardAI dispose maintenant d'une équipe métier simulée et versionnée :
+
+- 6 skills réutilisables dans [`founder_os/skills/`](founder_os/skills/) : Product Brief, SEO Research, Prospecting, Sales Copy, Admin Sandbox et Learning Coach ;
+- 6 fiches agents dans [`docs/agent-cards/`](docs/agent-cards/) : Code / Produit, SEO / Marché, Prospection, Mail / Sales, Admin / Compta et Coach / Apprentissage ;
+- un [protocole de simulation](docs/agent-simulation.md) avec instructions, niveaux d'autorisation et tests ;
+- une [matrice agents / skills / tools](docs/agent-skill-tool-matrix.md) couvrant mémoire, risques et approvals ;
+- 4 traces vérifiables dans [`evidence/runs/`](evidence/runs/) pour Code / Produit, SEO / Marché, Mail / Sales et Admin / Compta.
+
+Toutes les intégrations externes sont simulées. Les sorties restent des brouillons locaux ; écriture persistante, publication, contact et opération financière nécessitent une validation humaine.
+
+### Journal
+
+- **2026-08-11 — THP-005** : création et validation documentaire de l'équipe métier Founder OS pour MoodboardAI.
+
+### Repository
+
+[GamePartsOnline/vibecoding-ia-tool](https://github.com/GamePartsOnline/vibecoding-ia-tool)

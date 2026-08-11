@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning Coach"
+  short_description: "Build practical measurable learning loops"
+  default_prompt: "Use $learning-coach to design a measurable learning session from a concrete objective."
