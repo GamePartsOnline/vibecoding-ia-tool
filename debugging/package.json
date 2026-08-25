@@ -1,0 +1,13 @@
+{
+  "name": "thp-debugging-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exercice THP de débogage, refactoring et linting",
+  "scripts": {
+    "start": "node bugged.js",
+    "lint": "eslint bugged.js"
+  },
+  "devDependencies": {
+    "eslint": "10.9.1"
+  }
+}
