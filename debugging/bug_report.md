@@ -60,3 +60,18 @@ Ada: 16.67/20
 Linus: aucune note
 Grace: 17.67/20
 ```
+
+## Refactoring
+
+Le comportement reste identique, mais le code a été simplifié :
+
+- `students` devient `studentRecords` et `scores` devient `grades` pour mieux
+  décrire les données ;
+- les valeurs répétées sont placées dans `MAXIMUM_GRADE` et `NO_GRADES_LABEL` ;
+- `formatAverage` gère uniquement la présentation du résultat ;
+- `formatStudentResult` transforme un élève en une ligne de rapport ;
+- `map` et `join` construisent le rapport avant son affichage, sans mélanger le
+  calcul avec les effets de bord de `console.log`.
+
+Ces fonctions courtes ont chacune une responsabilité claire. Elles pourront être
+testées ou modifiées séparément.

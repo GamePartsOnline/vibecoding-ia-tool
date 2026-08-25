@@ -1,25 +1,33 @@
-const students = [
-  { name: "Ada", scores: [15, 18, 17] },
-  { name: "Linus", scores: undefined },
-  { name: "Grace", scores: [19, 16, 18] },
+const MAXIMUM_GRADE = 20;
+const NO_GRADES_LABEL = "aucune note";
+
+const studentRecords = [
+  { name: "Ada", grades: [15, 18, 17] },
+  { name: "Linus", grades: undefined },
+  { name: "Grace", grades: [19, 16, 18] },
 ];
 
-function calculateAverage(scores) {
-  if (!Array.isArray(scores) || scores.length === 0) {
+function calculateAverage(grades) {
+  if (!Array.isArray(grades) || grades.length === 0) {
     return null;
   }
 
-  const total = scores.reduce((sum, score) => sum + score, 0);
-  return total / scores.length;
+  const total = grades.reduce((sum, grade) => sum + grade, 0);
+  return total / grades.length;
 }
 
-students.forEach((student) => {
-  const average = calculateAverage(student.scores);
-
+function formatAverage(average) {
   if (average === null) {
-    console.log(`${student.name}: aucune note`);
-    return;
+    return NO_GRADES_LABEL;
   }
 
-  console.log(`${student.name}: ${average.toFixed(2)}/20`);
-});
+  return `${average.toFixed(2)}/${MAXIMUM_GRADE}`;
+}
+
+function formatStudentResult({ name, grades }) {
+  return `${name}: ${formatAverage(calculateAverage(grades))}`;
+}
+
+const averageReport = studentRecords.map(formatStudentResult).join("\n");
+
+console.log(averageReport);
