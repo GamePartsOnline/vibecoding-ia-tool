@@ -1,0 +1,46 @@
+# Rapport de débogage
+
+## Contexte
+
+Le script calcule et affiche la moyenne de chaque élève. Une donnée volontairement
+incomplète a été ajoutée pour reproduire un bug subtil.
+
+## Reproduction du bug
+
+Commande utilisée :
+
+```bash
+node debugging/bugged.js
+```
+
+Erreur observée :
+
+```text
+TypeError: Cannot read properties of undefined (reading 'reduce')
+    at calculateAverage (debugging/bugged.js:8:24)
+    at debugging/bugged.js:13:19
+```
+
+La trace indique une `TypeError` dans `calculateAverage`, à la ligne qui appelle
+`reduce`. La méthode est donc appelée sur une valeur qui n'est pas un tableau.
+
+## Recherche du problème
+
+L'ajout temporaire de cette ligne avant l'appel à `calculateAverage` permet
+d'inspecter chaque objet :
+
+```js
+console.log("Élève analysé :", student);
+```
+
+La sortie montre que `Linus` possède `scores: undefined`. Le problème vient donc
+des données d'entrée, et non de `reduce`.
+
+Question posée à l'IA :
+
+> Pourquoi JavaScript affiche-t-il `Cannot read properties of undefined (reading
+> 'reduce')`, et comment protéger une fonction de moyenne contre cette entrée ?
+
+L'explication obtenue confirme que `undefined` ne possède aucune méthode. Il faut
+valider l'argument avant le calcul et décider explicitement quoi faire lorsque les
+notes sont absentes.
