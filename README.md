@@ -15,6 +15,8 @@ designs, experiments, and technical exercises completed throughout the course.
 - Color palette, typography, and style suggestions.
 - Reusable prompts for HTML, Rails, and user stories.
 - A documented Founder OS with six specialized business skills and agents.
+- A Founder OS orchestrator with routing, approvals, handoffs, and a Sales
+  evaluator/optimizer loop.
 - Local memory experiments using an Obsidian-compatible vault.
 - Reproducible agent simulations and execution evidence.
 - A complete JavaScript debugging, refactoring, and linting exercise.
@@ -26,7 +28,7 @@ vibecoding-ia-tool/
 ├── debugging/          JavaScript debugging and linting exercise
 ├── docs/               Personas, user stories, agent cards, and documentation
 ├── evidence/runs/      Reproducible experiment and agent execution reports
-├── founder_os/skills/  Reusable Founder OS business skills
+├── founder_os/         Founder OS skills, orchestrator, and workflows
 ├── prompts/            Prompt templates and prompting guidelines
 ├── specs/              Product requirements and specifications
 ├── vault/              Local memory notes used by learning experiments
@@ -88,12 +90,27 @@ All external integrations are simulated. Outputs remain local drafts. Persistent
 writes, publication, external contact, and financial operations require explicit
 human approval.
 
+### Founder OS v1 Orchestration
+
+- [`Orchestrator agent`](founder_os/orchestrator/AGENT.md): agent registry,
+  handoff contract, authorization levels, final synthesis, and stop rules.
+- [`Routing rules`](docs/routing-rules.md): request-to-agent decision grid and
+  multi-agent recipes.
+- [`Web-offer workflow`](founder_os/workflows/prospect-web-offer.md): Product and
+  SEO parallel drafts, Sales handoff, evaluator/optimizer loop, and human gate.
+- [`Reference run`](evidence/runs/day-3-orchestration.md): complete dry-run for an
+  artisan requesting a showcase website focused on quote requests.
+- [`Setup`](docs/orchestration-setup.md): local stack, automated protocol,
+  simulated components, and next n8n iteration.
+
 ## Learning Log
 
 - **2026-08-11 — THP-005:** documented and validated the MoodboardAI Founder OS
   business-agent team.
 - **2026-08-25 — THP-MOD-006:** reproduced and fixed a JavaScript error,
   refactored the solution, added ESLint, and documented the debugging process.
+- **2026-08-25 — Founder OS v1:** documented a three-agent web-offer workflow,
+  approvals, evidence, and a Sales evaluator/optimizer loop.
 
 ## Repository
 
