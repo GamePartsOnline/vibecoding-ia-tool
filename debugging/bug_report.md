@@ -44,3 +44,19 @@ Question posée à l'IA :
 L'explication obtenue confirme que `undefined` ne possède aucune méthode. Il faut
 valider l'argument avant le calcul et décider explicitement quoi faire lorsque les
 notes sont absentes.
+
+## Correction
+
+`calculateAverage` vérifie maintenant que son argument est un tableau non vide.
+Elle renvoie `null` lorsque les notes sont absentes. Le code d'affichage traite
+explicitement ce cas avec le texte `aucune note` au lieu d'appeler `toFixed` sur
+une valeur invalide.
+
+Ce choix évite deux problèmes : l'appel de `reduce` sur `undefined` et une division
+par zéro pour un tableau vide. Après correction, la commande affiche :
+
+```text
+Ada: 16.67/20
+Linus: aucune note
+Grace: 17.67/20
+```
